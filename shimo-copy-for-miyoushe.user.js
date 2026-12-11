@@ -1,7 +1,9 @@
 // ==UserScript==
 // @name         石墨文档 · 复制为米游社格式
 // @namespace    local.shimo-copy-for-miyoushe
-// @version      1.1.0
+// @version      1.2.0
+// @license      MIT
+// @icon         data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23424d8e%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2213%22%20y%3D%2213%22%20width%3D%2238%22%20height%3D%2238%22%20rx%3D%226%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22m13%2043%2011-11%209%209%208-13%2010%2015%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E
 // @description  在石墨选中正文后，从浮窗选择普通复制或复制为米游社格式。
 // @match        https://shimo.im/docs/*
 // @run-at       document-idle
