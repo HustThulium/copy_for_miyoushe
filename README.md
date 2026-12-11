@@ -9,7 +9,3 @@
 3. 到米游社发帖正文按 `Ctrl+V`。图片由米游社原生粘贴流程处理。
 
 浮窗里的「复制」和普通 `Ctrl+C` 都会保留石墨原格式。
-
-## 兼容性
-
-已在桌面版 Chrome + Tampermonkey 验证。Firefox + Greasemonkey 未验证，可能回退到石墨原格式。
